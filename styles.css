@@ -1,0 +1,26 @@
+body{
+  background-color: #82cbe8;
+background: linear-gradient(90deg, rgba(130, 203, 232, 1) 0%, rgba(126, 189, 152, 1) 50%, rgba(83, 173, 237, 1) 100%);;
+}
+
+#btnAgregar {
+  min-width: 120px;
+}
+
+/* Centrar texto en celdas */
+.table th,
+.table td {
+  vertical-align: middle;
+  text-align: center;
+}
+
+#Navegacion{
+  text-align: center;
+  margin: 2%;
+  
+}
+/* Centrar el interruptor en la columna */
+.form-check-input {
+  cursor: pointer;
+  transform: scale(1.2);
+}
